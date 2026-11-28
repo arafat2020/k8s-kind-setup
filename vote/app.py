@@ -6,6 +6,8 @@ import random
 import json
 import logging
 
+import utils.transport
+import utils.session
 option_a = os.getenv('OPTION_A', "Cats")
 option_b = os.getenv('OPTION_B', "Dogs")
 hostname = socket.gethostname()
